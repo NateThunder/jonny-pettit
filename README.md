@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Jonny Pettit Website
 
-## Getting Started
+Premium photography + videography homepage built with Next.js App Router and Tailwind CSS.
 
-First, run the development server:
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Production build:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm run start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Customization guide
 
-## Learn More
+### Replace images and video
 
-To learn more about Next.js, take a look at the following resources:
+1. Swap placeholder assets in `public/placeholders/` with Jonny's final exports.
+2. Update image references in:
+- `components/HeroCollage.tsx`
+- `components/AboutSection.tsx`
+- `components/WorkSection.tsx`
+- `components/TestimonialsSection.tsx`
+3. Replace video embed URLs in `components/WorkSection.tsx` (`videoItems[].videoUrl`).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Update copy
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Headline/subheading: `components/HeroCollage.tsx`
+2. About text: `components/AboutSection.tsx`
+3. Work labels and descriptions: `components/WorkSection.tsx`
+4. Testimonials: `components/TestimonialsSection.tsx`
+5. Contact intro and service labels: `components/ContactSection.tsx`
 
-## Deploy on Vercel
+### Update pricing/services
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Edit service list and select options in `components/ContactSection.tsx`.
+2. Add package/pricing language in the contact intro text block.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Contact integration
+
+`app/api/contact/route.ts` is a stub endpoint.
+
+TODO in that file:
+- Send lead emails via Resend/SendGrid/Postmark.
+- Store submissions in your CRM/database.
+- Add spam prevention (honeypot and/or CAPTCHA).
