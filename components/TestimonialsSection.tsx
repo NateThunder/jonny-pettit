@@ -8,19 +8,19 @@ const items = [
     name: "Kylie Beard",
     quote:
       "I had tears by the end of our film. Every frame felt natural, and every image looked like a still from our favorite movie.",
-    image: "/placeholders/testimonial-1.jpg",
+    image: "/jonny%20church%20pics/DSC03337.JPG",
   },
   {
     name: "Marta & Theo",
     quote:
       "Jonny moved through the day quietly, but somehow captured everything. The gallery has depth, tenderness, and so much atmosphere.",
-    image: "/placeholders/testimonial-2.jpg",
+    image: "/jonny%20church%20pics/DSC03179.JPG",
   },
   {
     name: "The Larkin Family",
     quote:
       "The photos and film became part of our home immediately. Nothing felt posed, but every frame looked intentional and editorial.",
-    image: "/placeholders/testimonial-3.jpg",
+    image: "/jonny%20church%20pics/DSC02888.JPG",
   },
 ];
 
@@ -71,7 +71,7 @@ export function TestimonialsSection() {
               key={item.image}
               className="h-full w-full object-cover"
               src={item.image}
-              alt={`TODO: Replace with testimonial portrait for ${item.name}`}
+              alt={`${item.name} portrait`}
               width={1460}
               height={1020}
               sizes="(min-width: 1024px) 56vw, 96vw"

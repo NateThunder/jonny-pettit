@@ -19,13 +19,13 @@ export function VideoBanner() {
       <div className="relative left-1/2 right-1/2 -mx-[50vw] w-screen border-y border-[var(--line)] bg-[#151515]">
         <video
           className="h-[56vh] min-h-[280px] w-full object-cover sm:h-[72vh] sm:min-h-[360px] lg:h-[88vh]"
-          poster="/placeholders/hero-main.jpg"
+          poster="/jonny%20church%20pics/DSC03534.JPG"
           autoPlay={!reduceMotion}
           loop
           muted
           playsInline
           controls={reduceMotion}
-          aria-label="TODO: Replace with Jonny Pettit showreel"
+          aria-label="Jonny Pettit showreel"
         >
           <source src="/placeholders/showreel-stock.mp4" type="video/mp4" />
         </video>
