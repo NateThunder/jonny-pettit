@@ -30,8 +30,8 @@ export function AboutSection() {
           <div className="relative w-full max-w-[430px]">
             <Image
               className="w-full object-cover"
-              src="/placeholders/about-portrait.jpg"
-              alt="TODO: Replace with Jonny's portrait"
+              src="/jonny%20church%20pics/DSC03266.JPG"
+              alt="Portrait of Jonny in church"
               width={900}
               height={1160}
               sizes="(min-width: 1024px) 32vw, 90vw"

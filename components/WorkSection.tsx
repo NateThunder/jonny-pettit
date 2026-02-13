@@ -6,31 +6,31 @@ import Image from "next/image";
 type Tab = "photography" | "videography";
 
 const photoItems = [
-  { src: "/placeholders/work-photo-1.jpg", title: "Coastal Wedding Editorial", category: "Weddings" },
-  { src: "/placeholders/work-photo-2.jpg", title: "Morning at Home", category: "Families" },
-  { src: "/placeholders/work-photo-3.jpg", title: "Art Direction Study", category: "Brand" },
-  { src: "/placeholders/work-photo-4.jpg", title: "Autumn Elopement", category: "Weddings" },
-  { src: "/placeholders/work-photo-5.jpg", title: "Studio Portrait Story", category: "Editorial" },
-  { src: "/placeholders/work-photo-6.jpg", title: "Golden Hour Session", category: "Families" },
+  { src: "/jonny%20church%20pics/DSC02648.JPG", title: "Coastal Wedding Editorial", category: "Weddings" },
+  { src: "/jonny%20church%20pics/DSC02967.JPG", title: "Morning at Home", category: "Families" },
+  { src: "/jonny%20church%20pics/DSC03172.JPG", title: "Art Direction Study", category: "Brand" },
+  { src: "/jonny%20church%20pics/DSC03353.JPG", title: "Autumn Elopement", category: "Weddings" },
+  { src: "/jonny%20church%20pics/C6494T01.JPG", title: "Studio Portrait Story", category: "Editorial" },
+  { src: "/jonny%20church%20pics/C6512T01.JPG", title: "Golden Hour Session", category: "Families" },
 ];
 
 const videoItems = [
   {
-    src: "/placeholders/video-thumb-1.jpg",
+    src: "/jonny%20church%20pics/DSC02980.JPG",
     title: "A Summer Weekend",
     runtime: "03:42",
     description: "Wedding film in Napa Valley",
     videoUrl: "https://www.youtube.com/embed/ScMzIvxBSi4",
   },
   {
-    src: "/placeholders/video-thumb-2.jpg",
+    src: "/jonny%20church%20pics/DSC02642.JPG",
     title: "The New Chapter",
     runtime: "02:58",
     description: "Family documentary session",
     videoUrl: "https://www.youtube.com/embed/jNQXAC9IVRw",
   },
   {
-    src: "/placeholders/video-thumb-3.jpg",
+    src: "/jonny%20church%20pics/C6514T01.JPG",
     title: "Atelier Portrait",
     runtime: "01:47",
     description: "Brand story short film",
@@ -115,7 +115,7 @@ export function WorkSection() {
                   <Image
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                     src={item.src}
-                    alt={`TODO: Replace with ${item.title} image`}
+                    alt={item.title}
                     width={840}
                     height={960}
                     sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 94vw"
@@ -141,7 +141,7 @@ export function WorkSection() {
                     <Image
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                       src={item.src}
-                      alt={`TODO: Replace with thumbnail for ${item.title}`}
+                      alt={`${item.title} thumbnail`}
                       width={1280}
                       height={720}
                       sizes="(min-width: 1024px) 30vw, 95vw"
